@@ -1,0 +1,17 @@
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Persistence\bin\Release\net8.0\Haceb.InnovaHaceb.Persistence.deps.json
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Persistence\bin\Release\net8.0\Haceb.InnovaHaceb.Persistence.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Persistence\bin\Release\net8.0\Haceb.InnovaHaceb.Persistence.pdb
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Persistence\bin\Release\net8.0\Haceb.InnovaHaceb.Application.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Persistence\bin\Release\net8.0\Haceb.InnovaHaceb.Domain.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Persistence\bin\Release\net8.0\Haceb.InnovaHaceb.Application.pdb
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Persistence\bin\Release\net8.0\Haceb.InnovaHaceb.Domain.pdb
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Persistence\obj\Release\net8.0\Haceb.InnovaHaceb.Persistence.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Persistence\obj\Release\net8.0\Haceb.InnovaHaceb.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Persistence\obj\Release\net8.0\Haceb.InnovaHaceb.Persistence.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Persistence\obj\Release\net8.0\Haceb.InnovaHaceb.Persistence.AssemblyInfo.cs
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Persistence\obj\Release\net8.0\Haceb.InnovaHaceb.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Persistence\obj\Release\net8.0\Haceb.In.AD7BF6D3.Up2Date
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Persistence\obj\Release\net8.0\Haceb.InnovaHaceb.Persistence.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Persistence\obj\Release\net8.0\refint\Haceb.InnovaHaceb.Persistence.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Persistence\obj\Release\net8.0\Haceb.InnovaHaceb.Persistence.pdb
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Persistence\obj\Release\net8.0\ref\Haceb.InnovaHaceb.Persistence.dll

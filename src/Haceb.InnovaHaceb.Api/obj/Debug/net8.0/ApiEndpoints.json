@@ -1,0 +1,124 @@
+[
+  {
+    "ContainingType": "Haceb.InnovaHaceb.Api.Controllers.SolicitudController",
+    "Method": "CreteHistorial",
+    "RelativePath": "api/v1/Solicitud/create-historial",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Haceb.InnovaHaceb.Application.Database.Solicitud.Commands.CreateHistorial.CreateHistorialModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Haceb.InnovaHaceb.Api.Controllers.SolicitudController",
+    "Method": "CreteSolicitud",
+    "RelativePath": "api/v1/Solicitud/create-solicitud",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Haceb.InnovaHaceb.Application.Database.Solicitud.Commands.CreateSolicitud.CreateSolicitudModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Haceb.InnovaHaceb.Api.Controllers.SolicitudController",
+    "Method": "EliminarSolicitud",
+    "RelativePath": "api/v1/Solicitud/delete-solicitud/{idsolicitud}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idsolicitud",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Haceb.InnovaHaceb.Api.Controllers.SolicitudController",
+    "Method": "GetSolicitud",
+    "RelativePath": "api/v1/Solicitud/get-solicitudById/{idsolicitud}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idsolicitud",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Haceb.InnovaHaceb.Api.Controllers.SolicitudController",
+    "Method": "GetTrazaSolicitud",
+    "RelativePath": "api/v1/Solicitud/get-trasabilidad-solicitudById/{idSolicitud}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idSolicitud",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Haceb.InnovaHaceb.Api.Controllers.SolicitudController",
+    "Method": "GetSolicitud",
+    "RelativePath": "api/v1/Solicitud/list-solicitud",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Haceb.InnovaHaceb.Api.Controllers.SolicitudController",
+    "Method": "UpdateSolicitud",
+    "RelativePath": "api/v1/Solicitud/update-solicitud",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Haceb.InnovaHaceb.Application.Database.Solicitud.Commands.UpdateSolicitud.UpdateSolicitudModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Haceb.InnovaHaceb.Api.Controllers.UsuarioController",
+    "Method": "GetUsuario",
+    "RelativePath": "api/v1/Usuario/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Haceb.InnovaHaceb.Application.Database.Usuario.Queries.GetUserByUsuarioAndContrasena.UsuarioLoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

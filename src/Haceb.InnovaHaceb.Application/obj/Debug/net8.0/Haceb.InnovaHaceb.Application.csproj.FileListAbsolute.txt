@@ -1,0 +1,15 @@
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Application\bin\Debug\net8.0\Haceb.InnovaHaceb.Application.deps.json
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Application\bin\Debug\net8.0\Haceb.InnovaHaceb.Application.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Application\bin\Debug\net8.0\Haceb.InnovaHaceb.Application.pdb
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Application\bin\Debug\net8.0\Haceb.InnovaHaceb.Domain.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Application\bin\Debug\net8.0\Haceb.InnovaHaceb.Domain.pdb
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Application\obj\Debug\net8.0\Haceb.InnovaHaceb.Application.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Application\obj\Debug\net8.0\Haceb.InnovaHaceb.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Application\obj\Debug\net8.0\Haceb.InnovaHaceb.Application.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Application\obj\Debug\net8.0\Haceb.InnovaHaceb.Application.AssemblyInfo.cs
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Application\obj\Debug\net8.0\Haceb.InnovaHaceb.Application.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Application\obj\Debug\net8.0\Haceb.In.823E4B92.Up2Date
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Application\obj\Debug\net8.0\Haceb.InnovaHaceb.Application.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Application\obj\Debug\net8.0\refint\Haceb.InnovaHaceb.Application.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Application\obj\Debug\net8.0\Haceb.InnovaHaceb.Application.pdb
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Application\obj\Debug\net8.0\ref\Haceb.InnovaHaceb.Application.dll

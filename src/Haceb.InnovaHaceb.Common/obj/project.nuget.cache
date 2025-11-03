@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "vS28MVvI7ok=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\USER\\Desktop\\Haced\\Backend\\Haceb.InnovaHaceb\\src\\Haceb.InnovaHaceb.Common\\Haceb.InnovaHaceb.Common.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\USER\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.10\\microsoft.extensions.dependencyinjection.9.0.10.nupkg.sha512",
+    "C:\\Users\\USER\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.10\\microsoft.extensions.dependencyinjection.abstractions.9.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}

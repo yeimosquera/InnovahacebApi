@@ -1,0 +1,17 @@
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.External\bin\Release\net8.0\Haceb.InnovaHaceb.External.deps.json
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.External\bin\Release\net8.0\Haceb.InnovaHaceb.External.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.External\bin\Release\net8.0\Haceb.InnovaHaceb.External.pdb
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.External\obj\Release\net8.0\Haceb.InnovaHaceb.External.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.External\obj\Release\net8.0\Haceb.InnovaHaceb.External.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.External\obj\Release\net8.0\Haceb.InnovaHaceb.External.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.External\obj\Release\net8.0\Haceb.InnovaHaceb.External.AssemblyInfo.cs
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.External\obj\Release\net8.0\Haceb.InnovaHaceb.External.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.External\obj\Release\net8.0\Haceb.InnovaHaceb.External.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.External\obj\Release\net8.0\refint\Haceb.InnovaHaceb.External.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.External\obj\Release\net8.0\Haceb.InnovaHaceb.External.pdb
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.External\obj\Release\net8.0\ref\Haceb.InnovaHaceb.External.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.External\bin\Release\net8.0\Haceb.InnovaHaceb.Application.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.External\bin\Release\net8.0\Haceb.InnovaHaceb.Domain.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.External\bin\Release\net8.0\Haceb.InnovaHaceb.Application.pdb
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.External\bin\Release\net8.0\Haceb.InnovaHaceb.Domain.pdb
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.External\obj\Release\net8.0\Haceb.In.1CBAF5B6.Up2Date

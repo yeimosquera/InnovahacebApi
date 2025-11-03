@@ -1,0 +1,12 @@
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Common\bin\Release\net8.0\Haceb.InnovaHaceb.Common.deps.json
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Common\bin\Release\net8.0\Haceb.InnovaHaceb.Common.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Common\bin\Release\net8.0\Haceb.InnovaHaceb.Common.pdb
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Common\obj\Release\net8.0\Haceb.InnovaHaceb.Common.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Common\obj\Release\net8.0\Haceb.InnovaHaceb.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Common\obj\Release\net8.0\Haceb.InnovaHaceb.Common.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Common\obj\Release\net8.0\Haceb.InnovaHaceb.Common.AssemblyInfo.cs
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Common\obj\Release\net8.0\Haceb.InnovaHaceb.Common.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Common\obj\Release\net8.0\Haceb.InnovaHaceb.Common.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Common\obj\Release\net8.0\refint\Haceb.InnovaHaceb.Common.dll
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Common\obj\Release\net8.0\Haceb.InnovaHaceb.Common.pdb
+C:\Users\USER\Desktop\Haced\Backend\Haceb.InnovaHaceb\src\Haceb.InnovaHaceb.Common\obj\Release\net8.0\ref\Haceb.InnovaHaceb.Common.dll
